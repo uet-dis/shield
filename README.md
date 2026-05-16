@@ -17,16 +17,16 @@ The project evaluates 2 domain-specific ICS datasets:
 
 ```text
 ├── CICModbus2023_shield/    # Experiments on the CIC-Modbus-2023 dataset
-│   ├── code/                # Jupyter Notebook files for model evaluation
+│   ├── code/                # Jupyter Notebooks for data processing and model evaluation
 │   ├── data/                # Cleaned and split train/test data
-│   ├── labeling/            # Labeling scripts
-│   ├── matrix/              # Confusion Matrix evaluation results
-│   └── models/              # Trained models (GBT, FT-Transformer, TabNet, etc.)
+│   ├── labeling/            # Scripts and notebooks for data labeling
+│   ├── matrix/              # Confusion matrix evaluation results
+│   └── models/              # Trained model weights and checkpoints
 └── DNP3_shield/             # Experiments on the DNP3 Intrusion Detection dataset
-    ├── code/                # Notebook files for cleaning and running models
-    ├── data/                # Train/test data for the DNP3 system
-    ├── matrix/              # Evaluation matrices (baseline, k-fold, router, TRIDENT)
-    └── models/              # Weights of the trained models
+    ├── code/                # Jupyter Notebooks for data processing and model evaluation
+    ├── data/                # Cleaned and split train/test data
+    ├── matrix/              # Confusion matrix evaluation results
+    └── models/              # Trained model weights and checkpoints
 ```
 
 ## 📊 Datasets
