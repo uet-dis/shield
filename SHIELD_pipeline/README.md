@@ -24,7 +24,7 @@ SHIELD_pipeline/
 │   ├── 4_robustness/          # perturb.py, stream.py, stream_sv.py, extract_bg.py, bg.py, cross.py
 │   ├── 5_deployment/          # deploy.py
 │   ├── 6_first_series/        # resel.py, first_iec.py (original notebooks, see below)
-│   ├── 7_figures/             # figs.py, fig_arch.py
+│   ├── 7_figures/             # figs.py (timing figure)
 │   ├── data_checks/           # leak_dup.py, pairs.py, pubchk.py
 │   └── selection/             # validation-only experiments behind frozen.json (dev_*, amend*, fc, delta_dev, seg_cmp, seg_dev.sh)
 ├── results/
@@ -36,7 +36,7 @@ SHIELD_pipeline/
 │   ├── first_series/          # resel.json, iec/ (original notebooks run on IEC-104)
 │   ├── data_checks/           # leak_dup.json (near-duplicates between train and test)
 │   └── selection/             # validation scores behind frozen.json
-├── figures/                   # figures of the paper
+├── figures/                   # SHIELD.pdf/png (architecture), timing.pdf/png
 ├── frozen.json                # final configuration, the same for all datasets
 └── requirements.txt           # package versions used for the results
 ```
@@ -78,7 +78,7 @@ OMP_NUM_THREADS=8 python $S/5_deployment/deploy.py <ds> cpu|cuda
 python $S/6_first_series/resel.py
 python $S/6_first_series/first_iec.py prep|kfold|base|hier|ctx
 # 7. figures
-python $S/7_figures/figs.py timing,cm; python $S/7_figures/fig_arch.py
+python $S/7_figures/figs.py timing
 ```
 Notes:
 - `SHIELD_DEV=cpu` runs the networks on the CPU. Import scikit-learn before torch.
