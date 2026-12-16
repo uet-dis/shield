@@ -28,7 +28,7 @@ SEQWIN = dict(dnp3=dict(LSTM=10, CNNLSTM=20, FlowTrans=10, CNNTrans=50), iec=dic
 def seq_best(r, net):
     k = ('FLAT', 'W%d' % SEQWIN.get(r.name, {}).get(net, 50), net); return k if k in r.M else ('FLAT', 'W50', net)
 
-OLD = dict(a=.4, b=.4, g=.2, T=.1, lam=.85)                                   # MI weights of the first series (original notebooks)
+OLD = dict(a=.4, b=.4, g=.2, T=.1, lam=.85)                                   # fixed MI setting, reference of the equivalence test in sig.py (Series 1 notebooks use .45/.45/.1, T=.3)
 SIG = {'conf': dict(a=1, b=0, g=0), 'agr': dict(a=0, b=1, g=0), 'ctx': dict(a=0, b=0, g=1)}
 def catalogue(r, which='test'):
     """name -> predictions."""

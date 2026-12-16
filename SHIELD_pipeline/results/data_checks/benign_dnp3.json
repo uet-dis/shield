@@ -1,0 +1,149 @@
+{
+ "benign_test_flows": 200,
+ "flagged_by_most_models": 33,
+ "positions": [
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  140,
+  192
+ ],
+ "flagged_by_most_models_per_day": {
+  "2020-05-18": 31,
+  "2020-05-19": 2
+ },
+ "time_range_on_2020-05-18": [
+  "2020-05-18 14:31:00",
+  "2020-05-18 22:20:48"
+ ],
+ "flagged_per_model": {
+  "flat@S@ET": {
+   "flagged": 35,
+   "share_of_benign": 17.5,
+   "on_2020-05-18": 31,
+   "share_on_2020-05-18": 88.57142857142857
+  },
+  "flat@S@RF": {
+   "flagged": 31,
+   "share_of_benign": 15.5,
+   "on_2020-05-18": 31,
+   "share_on_2020-05-18": 100.0
+  },
+  "flat@S@XGB": {
+   "flagged": 34,
+   "share_of_benign": 17.0,
+   "on_2020-05-18": 31,
+   "share_on_2020-05-18": 91.17647058823529
+  },
+  "flat@S@CatBoost": {
+   "flagged": 31,
+   "share_of_benign": 15.5,
+   "on_2020-05-18": 31,
+   "share_on_2020-05-18": 100.0
+  },
+  "flat@S@LightGBM": {
+   "flagged": 31,
+   "share_of_benign": 15.5,
+   "on_2020-05-18": 31,
+   "share_on_2020-05-18": 100.0
+  },
+  "flat@S@MLP": {
+   "flagged": 89,
+   "share_of_benign": 44.5,
+   "on_2020-05-18": 32,
+   "share_on_2020-05-18": 35.95505617977528
+  },
+  "flat@S@TabNet": {
+   "flagged": 30,
+   "share_of_benign": 15.0,
+   "on_2020-05-18": 30,
+   "share_on_2020-05-18": 100.0
+  },
+  "flat@S@FTT": {
+   "flagged": 90,
+   "share_of_benign": 45.0,
+   "on_2020-05-18": 33,
+   "share_on_2020-05-18": 36.666666666666664
+  },
+  "seq@LSTM": {
+   "flagged": 51,
+   "share_of_benign": 25.5,
+   "on_2020-05-18": 27,
+   "share_on_2020-05-18": 52.94117647058823
+  },
+  "seq@CNNLSTM": {
+   "flagged": 47,
+   "share_of_benign": 23.5,
+   "on_2020-05-18": 22,
+   "share_on_2020-05-18": 46.808510638297875
+  },
+  "seq@FlowTrans": {
+   "flagged": 53,
+   "share_of_benign": 26.5,
+   "on_2020-05-18": 29,
+   "share_on_2020-05-18": 54.716981132075475
+  },
+  "seq@CNNTrans": {
+   "flagged": 70,
+   "share_of_benign": 35.0,
+   "on_2020-05-18": 29,
+   "share_on_2020-05-18": 41.42857142857143
+  },
+  "hierMI@S": {
+   "flagged": 31,
+   "share_of_benign": 15.5,
+   "on_2020-05-18": 31,
+   "share_on_2020-05-18": 100.0
+  },
+  "hierMI@S+TE+Q": {
+   "flagged": 47,
+   "share_of_benign": 23.5,
+   "on_2020-05-18": 31,
+   "share_on_2020-05-18": 65.95744680851064
+  }
+ },
+ "block_predicted_as_by_static_pool": {
+  "REPLAY": 28,
+  "MITM_DOS": 3,
+  "NORMAL": 2
+ },
+ "block_5_nearest_training_labels": {
+  "REPLAY": 134,
+  "MITM_DOS": 21,
+  "STOP_APP": 7,
+  "INIT_DATA": 3
+ },
+ "other_benign_5_nearest_training_labels": {
+  "NORMAL": 721,
+  "INIT_DATA": 57,
+  "STOP_APP": 57
+ }
+}

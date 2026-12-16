@@ -25,7 +25,7 @@ SHIELD_pipeline/
 │   ├── 5_deployment/          # deploy.py
 │   ├── 6_first_series/        # resel.py, first_iec.py (original notebooks, see below)
 │   ├── 7_figures/             # figs.py (timing figure)
-│   ├── data_checks/           # leak_dup.py, pairs.py, pubchk.py
+│   ├── data_checks/           # leak_dup.py, pairs.py, pubchk.py, pub_index.py, benign_dnp3.py
 │   └── selection/             # validation-only experiments behind frozen.json (dev_*, amend*, fc, delta_dev, seg_cmp, seg_dev.sh)
 ├── results/
 │   ├── predictions/           # test predictions of every system: <dataset>_<protocol>_f<fold>_s<seed>.npz
@@ -34,7 +34,7 @@ SHIELD_pipeline/
 │   ├── robustness/            # timing perturbation, continuous stream, background traffic, cross-protocol transfer
 │   ├── deployment/            # latency, throughput and memory (CPU / CUDA)
 │   ├── first_series/          # resel.json, iec/ (original notebooks run on IEC-104)
-│   ├── data_checks/           # leak_dup.json (near-duplicates between train and test)
+│   ├── data_checks/           # leak_dup.json (near-duplicates between train and test), pub_index.json (DNP3 row indices), benign_dnp3.json (flagged benign DNP3 flows)
 │   └── selection/             # validation scores behind frozen.json
 ├── figures/                   # SHIELD.pdf/png (architecture), timing.pdf/png
 ├── frozen.json                # final configuration, the same for all datasets
@@ -79,6 +79,8 @@ python $S/6_first_series/resel.py
 python $S/6_first_series/first_iec.py prep|kfold|base|hier|ctx
 # 7. figures
 python $S/7_figures/figs.py timing
+# data checks
+python $S/data_checks/leak_dup.py; python $S/data_checks/pub_index.py; python $S/data_checks/benign_dnp3.py
 ```
 Notes:
 - `SHIELD_DEV=cpu` runs the networks on the CPU. Import scikit-learn before torch.
