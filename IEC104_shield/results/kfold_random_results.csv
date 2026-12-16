@@ -1,0 +1,4 @@
+model,acc_mean,acc_std,f1_macro_mean,f1_macro_std,precision_mean,recall_mean,fpr_mean
+RF_kfold,0.7286,0.0159,0.6945,0.0174,0.7114,0.6821,0.0848
+ET_kfold,0.7204,0.0163,0.6872,0.0165,0.6973,0.6796,0.0857
+XGB_kfold,0.7291,0.0114,0.7169,0.0099,0.7129,0.7223,0.079

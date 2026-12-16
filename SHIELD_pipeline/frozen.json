@@ -1,0 +1,17 @@
+{
+ "pool": "S+TE+Q",
+ "method": "MI",
+ "K": 5,
+ "W": 50,
+ "routing": "soft",
+ "rel": "cls",
+ "mi": {
+  "a": 0.0,
+  "b": 0.2,
+  "g": 0.8,
+  "T": 0.02,
+  "lam": 0.0
+ },
+ "rank": "inner",
+ "refit": "refit"
+}
