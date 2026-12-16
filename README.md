@@ -106,19 +106,19 @@ The project evaluates 3 domain-specific ICS datasets:
 │   │   ├── iec104_merged_sorted_by_time.csv            # Full dataset sorted chronologically
 │   │   ├── iec104_train_70_time_order.csv              # 70% chronological split training set
 │   │   ├── iec104_test_30_time_order.csv               # 30% chronological split test set
-│   │   └── first_series/                               # Chronological split in the CIC-Modbus-2023 notebook format (SHIELD_pipeline/code/first_iec.py)
+│   │   └── first_series/                               # Chronological split in the CIC-Modbus-2023 notebook format (SHIELD_pipeline/scripts/6_first_series/first_iec.py)
 │   ├── data.dvc                                        # DVC tracking pointer for the data directory
 │   ├── matrix/                                         # Confusion matrix results for evaluated models
 │   ├── models/                                         # Trained models (tracked via DVC)
 │   ├── models.dvc                                      # DVC tracking pointer for the models directory
 │   └── results/                                        # Result tables (CSV) of the notebooks
 │
-├── SHIELD_pipeline/                                    # One audited pipeline for all three datasets (see SHIELD_pipeline/README.md)
-│   ├── code/                                           # Python scripts: training, fusion, evaluation, robustness and deployment analyses
-│   ├── results/                                        # All scores (JSON) and test predictions of every system
+├── SHIELD_pipeline/                                    # One pipeline for all three datasets (see SHIELD_pipeline/README.md)
+│   ├── shield/                                         # Library: data loading, temporal context, learners, fusion, metrics
+│   ├── scripts/                                        # 1_train, 2_evaluate, 3_ablation, 4_robustness, 5_deployment, 6_first_series, 7_figures
+│   ├── results/                                        # Scores (JSON) and test predictions, grouped like the scripts
 │   ├── figures/                                        # Figures
 │   ├── frozen.json                                     # Final configuration, the same for all datasets
-│   ├── PROTOCOL.md                                     # Experiment protocol and decision log
 │   └── requirements.txt                                # Package versions
 │
 └── README.md                                           # Repository documentation and instructions
@@ -176,7 +176,7 @@ To retrieve the datasets and trained models and populate your local workspace, f
 
 ## 🔁 Reproducing the Results
 The notebooks in each `*_shield/code/` folder are run in numerical order from inside that folder (all paths are relative).
-The unified pipeline for all three datasets is in `SHIELD_pipeline/`; see `SHIELD_pipeline/README.md` for the commands and `SHIELD_pipeline/PROTOCOL.md` for the experiment protocol.
+The unified pipeline for all three datasets is in `SHIELD_pipeline/`; see `SHIELD_pipeline/README.md` for the layout and the commands.
 
 ## ✍️ Authors
 - **Hung T. Nguyen:** 22024519@vnu.edu.vn
